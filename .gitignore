@@ -1,0 +1,61 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Reference copy of the live production site (not part of this project)
+main_project_code_(just  for refrence)/
+.cache/
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.tmp-*
+/.figma/design-context/
+
+# Platform-managed agentplat state, not project source. In the
+# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
+# repo root IS the workspace root, so these land inside this repo rather than
+# beside it.
+/.plugins/
+/.opencode-skills/
+
+# With Git LFS enabled for these images, git restore alone cannot clear the
+# apparent changes. The public image rules in .gitattributes fix this for
+# tracked files. These ignore entries apply if a listed path becomes untracked.
+/public/assets/Retro_Child_and_City_Stamp.png
+/public/assets/anurit-logo-black.png
+/public/assets/anurit-logo-white.png
+/public/assets/anurit-logo.png
+/public/assets/askdataimage.png
+/public/assets/bf192-.png
+/public/assets/bf192.png
+/public/assets/df04a.png
+/public/assets/dynamicurlimage.png
+/public/assets/rownoteimage.png
+/public/favicon-512.png
+/public/favicon.ico
+/public/images/askdataimage.png
+/public/images/brookfieldlogo.png
+/public/images/dynamic-url-image-visual.png
+/public/images/dynamicurlimage.png
+/public/images/highmarklogo.jpg
+/public/images/rownoteimage.png
+
+# Local content/docs - not committed
+about_us_website_content.txt
+services-details.txt
+AGENTS.md
+CLAUDE.md
+.commandcode/
+
+# local npm config
+.npmrc
+.open-next/
+.wrangler/
+.dev.vars*
